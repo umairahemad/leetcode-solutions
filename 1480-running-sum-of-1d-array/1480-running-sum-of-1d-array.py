@@ -3,7 +3,10 @@ class Solution:
         total = 0 
         result = []
         for num in nums:
-            total += num
+            total = total + num 
             result.append(total)
         return result 
+
+            
+
     

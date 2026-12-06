@@ -1,6 +1,10 @@
 class Solution:
     def maximumWealth(self, accounts: list[list[int]]) -> int:
-        return max([sum(acc) for acc in accounts]) 
+        rich = 0 
+        for i in accounts:
+            rich = max(rich, sum(i))
+        return rich 
+    
 
         
         
